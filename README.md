@@ -2,10 +2,8 @@
 <h6 align="center">jaovitudev</h6>
 
 <p align="center">
-  <i>"A programação transforma ideias em soluções. Cada linha de código é um passo em direção ao conhecimento."
--Gustavo Guanabara
-
-
+  <i>"A programação transforma ideias em soluções. Cada linha de código é um passo em direção ao conhecimento."</i>
+  <br>- Gustavo Guanabara
 </p>
 
 <div align="center">
@@ -35,7 +33,11 @@ Meu objetivo é seguir carreira como desenvolvedor, evoluindo constantemente min
 <h3 align="center">Tecnologias</h3>
 
 <div align="center">
-  <img src="https://cdn.simpleicons.org/python/ffffff" height="40" alt="python logo" title="Python" />
+  <img src="https://cdn.simpleicons.org/pandas/ffffff" height="40" alt="Pandas logo" title="Pandas" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/python/ffffff" height="40" alt="Python logo" title="Python" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/streamlit/ffffff" height="40" alt="Streamlit logo" title="Streamlit" />
 </div>
 
 <h3 align="center">IDEs</h3>
