@@ -6,11 +6,13 @@
   <br>- Gustavo Guanabara
 </p>
 
-<div align="center">
-  <a href="https://github.com/jaovitudev" target="_blank" title="Meu Perfil no GitHub">
-    <img src="https://cdn.simpleicons.org/github/ffffff" width="52" height="40" alt="GitHub" />
-  </a>
-</div>
+<p align="center">
+  <a href="https://jaovitudev.github.io/" target="_blank"><b>🌐 Acessar meu Portfólio</b></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com/jaovitudev" target="_blank"><b>💻 Meu Perfil no GitHub</b></a>
+</p>
+
+
 
 <br>
 
